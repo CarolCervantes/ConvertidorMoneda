@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Convertidor de Moneda</string>
+    <string name="label_monto">Ingrese la cantidad a convertir:</string>
+    <string name="hint_monto">Ej: 100.50</string>
+    <string name="label_origen">Moneda de Origen:</string>
+    <string name="label_destino">Moneda de Destino:</string>
+    <string name="moneda_usd">Dólar estadounidense (USD)</string>
+    <string name="moneda_eur">Euro (EUR)</string>
+    <string name="moneda_cop">Peso Colombiano (COP)</string>
+    <string name="btn_convertir">CONVERTIR MONEDA</string>
+    <string name="label_resultado">Resultado:</string>
+</resources>
